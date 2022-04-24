@@ -16,7 +16,8 @@ These are sponsored links. If you buy a Pebble from them I also get a little bon
 
 ### Watch the AutoPebble Tutorial video:
 
-<iframe src="https://www.youtube.com/embed/HEYlPuX-YII?feature=oembed" allowfullscreen="" width="640" height="360" frameborder="0"></iframe>  
+https://www.youtube.com/embed/HEYlPuX-YII
+
 To get started with AutoPebble follow these steps:
 
 -   (Optional) Create a new project in Tasker called AutoPebble and assign it the AutoPebble icon. This will help you keep things organized. You can create a new project by disabling beginner mode in the Tasker settings and long-clicking the bar at the bottom
@@ -55,8 +56,6 @@ If you have any questions, please join our [Google+ community](https://plus.goog
 
 ### More Tips
 
-<iframe src="https://www.youtube.com/embed/NG06evDdAHY?feature=oembed" allowfullscreen="" width="640" height="360" frameborder="0"></iframe>
-
-<iframe src="https://www.youtube.com/embed/vK3YigB-ZpE?feature=oembed" allowfullscreen="" width="640" height="360" frameborder="0"></iframe>
-
-<iframe src="https://www.youtube.com/embed/HqujAt5QhgU?feature=oembed" allowfullscreen="" width="640" height="360" frameborder="0"></iframe>
+  * https://www.youtube.com/embed/NG06evDdAHY
+  * https://www.youtube.com/embed/vK3YigB-ZpE
+  * https://www.youtube.com/embed/HqujAt5QhgU
