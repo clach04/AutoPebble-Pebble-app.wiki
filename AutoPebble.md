@@ -12,6 +12,8 @@ Automate your Life from your Wrist!
 
 https://www.youtube.com/embed/HEYlPuX-YII
 
+### Get Started
+
 To get started with AutoPebble follow these steps:
 
 -   (Optional) Create a new project in Tasker called AutoPebble and assign it the AutoPebble icon. This will help you keep things organized. You can create a new project by disabling beginner mode in the Tasker settings and long-clicking the bar at the bottom
