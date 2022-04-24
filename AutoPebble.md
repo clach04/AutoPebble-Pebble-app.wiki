@@ -10,7 +10,7 @@ Automate your Life from your Wrist!
 
 ### Watch the AutoPebble Tutorial video:
 
-https://www.youtube.com/embed/HEYlPuX-YII
+https://www.youtube.com/watch?v=HEYlPuX-YII
 
 ### Get Started
 
@@ -52,6 +52,6 @@ If you have any questions, please join our [Google+ community](https://plus.goog
 
 ### More Tips
 
-  * https://www.youtube.com/embed/NG06evDdAHY
-  * https://www.youtube.com/embed/vK3YigB-ZpE
-  * https://www.youtube.com/embed/HqujAt5QhgU
+  * https://www.youtube.com/watch?v=NG06evDdAHY
+  * https://www.youtube.com/watch?v=vK3YigB-ZpE
+  * https://www.youtube.com/watch?v=HqujAt5QhgU
