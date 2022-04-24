@@ -52,6 +52,6 @@ If you have any questions, please join our [Google+ community](https://plus.goog
 
 ### More Tips
 
-  * https://www.youtube.com/watch?v=NG06evDdAHY
-  * https://www.youtube.com/watch?v=vK3YigB-ZpE
-  * https://www.youtube.com/watch?v=HqujAt5QhgU
+  * AutoPebble Quick Tip - Listen To Song https://www.youtube.com/watch?v=NG06evDdAHY
+  * AutoPebble Quick Tip - App List https://www.youtube.com/watch?v=vK3YigB-ZpE
+  * AutoPebble Quick Tip - Other Pebble App Commands https://www.youtube.com/watch?v=HqujAt5QhgU
