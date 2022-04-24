@@ -10,10 +10,6 @@
 
 #### [Android Headlines](http://goo.gl/3fAA4L)
 
-### Get a Pebble ![🙂](https://s.w.org/images/core/emoji/11/svg/1f642.svg)
-
-These are sponsored links. If you buy a Pebble from them I also get a little bonus out of it, so everyone wins ![🙂](https://s.w.org/images/core/emoji/11/svg/1f642.svg)  
-
 ### Watch the AutoPebble Tutorial video:
 
 https://www.youtube.com/embed/HEYlPuX-YII
@@ -35,7 +31,7 @@ To get started with AutoPebble follow these steps:
 -   There should be a “Commands” tab there that shows a “Popup” command. This is what happened when you selected the “Popup” option on your Pebble: you received a command that joined the “home” prefix you configured above with the “Popup” label that you selected
 -   Now lets react to this command. Open Tasker again and add a new profile with a State->Plugins->”AutoPebble” condition
 -   Under Command Filter write “Popup”. Accept the settings
--   In the Task create a new “Popup” Tasker action and in the text field write “SUCCESS!”. You can not write it in all caps if you’re not that excited ![😉](https://s.w.org/images/core/emoji/11/svg/1f609.svg)
+-   In the Task create a new “Popup” Tasker action and in the text field write “SUCCESS!”. You can not write it in all caps if you’re not that excited !😉
 -   Now exit Tasker again with the Tasker back button and select the “Popup” option on your Pebble again. You should see the popup on your Android device!
 -   Now go back to your “AutoPebble List” action and in the “Actions” field write:
     -   Popup=:=This is some text,Say=:=Hello
@@ -52,7 +48,7 @@ To get started with AutoPebble follow these steps:
 Now have fun! Explore all the AutoPebble options and create your own Pebble apps right from Tasker! Check out how to use the AutoPebble command system [here](http://joaoapps.com/autoapps-command-system/)[  
 ](http://joaoapps.com/autoapps-command-system/)
 
-If you have any questions, please join our [Google+ community](https://plus.google.com/u/0/communities/110193399489813640793) where there are thousands of people willing to help, including me! ![🙂](https://s.w.org/images/core/emoji/11/svg/1f642.svg)
+If you have any questions, please join our [Google+ community](https://plus.google.com/u/0/communities/110193399489813640793) where there are thousands of people willing to help, including me! !🙂
 
 ### More Tips
 
