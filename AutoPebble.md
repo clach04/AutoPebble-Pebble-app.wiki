@@ -4,11 +4,9 @@
 
 ### AutoPebble Featured on:
 
-#### [Android Police](http://goo.gl/UbFgS9)
-
-#### [Android Authority](http://goo.gl/HzNFeO)
-
-#### [Android Headlines](http://goo.gl/3fAA4L)
+  * [Android Police](http://goo.gl/UbFgS9)
+  * [Android Authority](http://goo.gl/HzNFeO)
+  * [Android Headlines](http://goo.gl/3fAA4L)
 
 ### Watch the AutoPebble Tutorial video:
 
